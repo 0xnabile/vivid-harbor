@@ -1,4 +1,4 @@
 # vivid-harbor
 
-Development progress: step 7 of 9.
+Development progress: step 8 of 9.
 Language: java.
